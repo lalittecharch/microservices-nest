@@ -14,7 +14,7 @@ async function bootstrap() {
   const app = await NestFactory.createMicroservice<MicroserviceOptions>(
     MediaModule,
     {
-      transport: Transport.RMQ, // Transport.TCP
+      transport: Transport.RMQ,
       options: {
         urls: [rmqurl],
         queue: media_queue,
